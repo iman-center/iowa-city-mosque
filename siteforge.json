@@ -1,8 +1,8 @@
 {
   "siteforge": 1,
   "kind": "site",
-  "id": "site1w0wd2f193z",
-  "exportedAt": "2026-11-25T04:18:13.356Z",
+  "id": "siten0qkyq1273",
+  "exportedAt": "2026-12-02T12:41:03.925Z",
   "content": {
     "name": "Iowa City Mosque",
     "theme": {
@@ -40,14 +40,14 @@
       "layout": "left"
     },
     "footer": {
-      "id": "s1203gimix9h",
+      "id": "s1me3bfhquqk",
       "theme": "dark",
       "rows": 9,
       "padTop": 72,
       "padBottom": 40,
       "blocks": [
         {
-          "id": "b1wb7yxh5ff3",
+          "id": "b1acem3s1fir",
           "type": "text",
           "d": {
             "x": 0,
@@ -56,12 +56,12 @@
             "h": 7
           },
           "props": {
-            "html": "<p><img src=\"/samples/iowa-city-mosque-logo.png\" alt=\"Masjid Al-Iman — Al-Iman Center of Iowa\" width=\"96\" height=\"96\" style=\"display:block;background:var(--c-white);padding:8px;border-radius:18px\"></p><h3 style=\"font-size:1.6em;margin-bottom:.2em\">Iowa City Mosque</h3><p class=\"sf-arabic sf-sm\" dir=\"rtl\" lang=\"ar\" style=\"text-align:left\">مسجد الإيمان</p><p class=\"sf-small\">Al-Iman Center of Iowa, Inc. — a non-profit organization serving the Muslim community of Iowa City, Coralville and North Liberty.</p>"
+            "html": "<p><img src=\"/samples/iowa-city-mosque-logo.png\" alt=\"Masjid Al-Iman — Al-Iman Center of Iowa\" width=\"96\" height=\"96\" style=\"display:block;background:var(--c-white);padding:8px;border-radius:18px\"></p><h3 style=\"font-size:1.6em;margin-bottom:.2em\">Iowa City Mosque</h3><p class=\"sf-arabic sf-sm\" dir=\"rtl\" lang=\"ar\" style=\"text-align:left\">مسجد الإيمان</p><p class=\"sf-small\">Al-Iman Center of Iowa, Inc. — a non-profit organization serving the Muslim community of Iowa City, Coralville and North Liberty.</p><p class=\"sf-social\"><a href=\"https://www.youtube.com/@iowacitymosque384/\" target=\"_blank\" rel=\"noopener\" aria-label=\"YouTube\" title=\"YouTube\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2 15.2 12 10 8.8z\"/></svg></a><a href=\"https://t.me/iowacitymosque\" target=\"_blank\" rel=\"noopener\" aria-label=\"Telegram\" title=\"Telegram\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M21.4 3.6 2.9 10.8c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.5c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.5-1.7zM8.4 13.5l9.7-6.1c.5-.3.9-.1.5.2l-8 7.3-.3 3.3z\"/></svg></a><a href=\"https://iowacitymosque.mixlr.com\" target=\"_blank\" rel=\"noopener\" aria-label=\"Mixlr — listen live\" title=\"Mixlr — listen live\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M8.5 15.5a5 5 0 0 1 0-7M15.5 8.5a5 5 0 0 1 0 7M5.6 18.4a9 9 0 0 1 0-12.8M18.4 5.6a9 9 0 0 1 0 12.8\"/></svg></a></p>"
           },
           "style": {}
         },
         {
-          "id": "bc6osdx1i8q",
+          "id": "b14nhj3j8il7",
           "type": "text",
           "d": {
             "x": 10,
@@ -75,7 +75,7 @@
           "style": {}
         },
         {
-          "id": "b1rtiv8m15bw",
+          "id": "b1tlhx9v22tz",
           "type": "text",
           "d": {
             "x": 17,
@@ -89,7 +89,7 @@
           "style": {}
         },
         {
-          "id": "b5em0ia831m",
+          "id": "b1ixbeca1fuh",
           "type": "menu",
           "d": {
             "x": 17,
@@ -141,7 +141,7 @@
           }
         },
         {
-          "id": "bdji5251m1i",
+          "id": "b1bmwb0h1khr",
           "type": "line",
           "d": {
             "x": 0,
@@ -158,7 +158,7 @@
           "style": {}
         },
         {
-          "id": "bd70uyr1xws",
+          "id": "b1row3s01yp6",
           "type": "text",
           "d": {
             "x": 0,
@@ -172,7 +172,7 @@
           "style": {}
         },
         {
-          "id": "b1gukzfd4bu4",
+          "id": "bxmx36q1ntj",
           "type": "links",
           "d": {
             "x": 12,
@@ -198,7 +198,7 @@
               },
               {
                 "title": "Live on Mixlr",
-                "url": "http://mixlr.com/iowacitymosque",
+                "url": "https://iowacitymosque.mixlr.com",
                 "description": "",
                 "newTab": true
               }
@@ -215,56 +215,20 @@
     },
     "pages": [
       {
-        "id": "pzb82wf1quh",
+        "id": "p1wd7xeh9ud0",
         "title": "Home",
         "slug": "",
         "showInNav": true,
         "sections": [
           {
-            "id": "sfbcy7l9kkq",
-            "theme": "white",
-            "rows": 25,
-            "padTop": 24,
-            "padBottom": 24,
-            "blocks": [
-              {
-                "id": "b1dtucye1y3j",
-                "type": "image",
-                "d": {
-                  "x": 0,
-                  "y": 0,
-                  "w": 24,
-                  "h": 25
-                },
-                "props": {
-                  "src": "asset:afsn1ecfo5e",
-                  "alt": "",
-                  "fit": "contain",
-                  "href": "",
-                  "caption": "",
-                  "newTab": false
-                },
-                "style": {},
-                "m": {
-                  "x": 0,
-                  "y": 0,
-                  "w": 8,
-                  "h": 8
-                }
-              }
-            ],
-            "name": "Image",
-            "mobileRows": 8
-          },
-          {
-            "id": "svvvc92uydd",
+            "id": "szx6llvsbpu",
             "theme": "dark",
             "rows": 21,
             "padTop": 48,
             "padBottom": 72,
             "blocks": [
               {
-                "id": "b1610nwx8qib",
+                "id": "bj0i8ldaj9k",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -286,7 +250,7 @@
                 }
               },
               {
-                "id": "b12jofpf1tg6",
+                "id": "b1956bk61xj7",
                 "type": "button",
                 "d": {
                   "x": 0,
@@ -311,7 +275,7 @@
                 }
               },
               {
-                "id": "b4ss6duz1vo",
+                "id": "b1i9yssf2way",
                 "type": "button",
                 "d": {
                   "x": 5,
@@ -336,7 +300,7 @@
                 }
               },
               {
-                "id": "bdnslh41019",
+                "id": "b8qm38e1759",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -356,7 +320,7 @@
                 }
               },
               {
-                "id": "b1asjsswfbc5",
+                "id": "bw8vgsi1vq6",
                 "type": "embed",
                 "d": {
                   "x": 13,
@@ -390,14 +354,14 @@
             "name": "Hero"
           },
           {
-            "id": "sdfnsgqqpf0",
+            "id": "soa9t901w33",
             "theme": "light",
             "rows": 4,
             "padTop": 32,
             "padBottom": 32,
             "blocks": [
               {
-                "id": "b904nuu1lhl",
+                "id": "b16nz3a3120x",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -413,7 +377,7 @@
                 }
               },
               {
-                "id": "b14mj6sz1kb3",
+                "id": "bwv9wba1ll9",
                 "type": "button",
                 "d": {
                   "x": 14,
@@ -432,7 +396,7 @@
                 "style": {}
               },
               {
-                "id": "b1fafwso13io",
+                "id": "b1j1u35k15m5",
                 "type": "button",
                 "d": {
                   "x": 19,
@@ -454,14 +418,14 @@
             "name": "App strip"
           },
           {
-            "id": "s1qy3komcfru",
+            "id": "s1x1dx991757",
             "theme": "light",
             "rows": 21,
             "padTop": 88,
             "padBottom": 88,
             "blocks": [
               {
-                "id": "b1glufx21bjw",
+                "id": "b14do8w2ont4",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -475,7 +439,7 @@
                 "style": {}
               },
               {
-                "id": "b55w05y1wdz",
+                "id": "bhgjfmhsoq7",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -493,7 +457,7 @@
                 }
               },
               {
-                "id": "b8280so1qug",
+                "id": "becgfgx1g9u",
                 "type": "text",
                 "d": {
                   "x": 8,
@@ -511,7 +475,7 @@
                 }
               },
               {
-                "id": "bdekaiq17fp",
+                "id": "byvta936a1t",
                 "type": "text",
                 "d": {
                   "x": 16,
@@ -529,7 +493,7 @@
                 }
               },
               {
-                "id": "bv8fklv1ugj",
+                "id": "b1qvll2i14al",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -543,7 +507,7 @@
                 "style": {}
               },
               {
-                "id": "bzbaa8n1hi5",
+                "id": "b2wfowbfcxk",
                 "type": "button",
                 "d": {
                   "x": 5,
@@ -562,7 +526,7 @@
                 "style": {}
               },
               {
-                "id": "b1igm56hciao",
+                "id": "b3t10to4vzi",
                 "type": "button",
                 "d": {
                   "x": 12,
@@ -586,14 +550,14 @@
             "name": "Invitation"
           },
           {
-            "id": "s1uuoi041xsw",
+            "id": "s1kbhm2ieaad",
             "theme": "white",
             "rows": 12,
             "padTop": 88,
             "padBottom": 88,
             "blocks": [
               {
-                "id": "ba3u6av1mz4",
+                "id": "b76lbkj9ec4",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -607,7 +571,7 @@
                 "style": {}
               },
               {
-                "id": "bg1pezddeja",
+                "id": "bfud92l11k9",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -628,7 +592,7 @@
                 }
               },
               {
-                "id": "bxe06dx1i1p",
+                "id": "bdlrqcm1fg3",
                 "type": "text",
                 "d": {
                   "x": 6,
@@ -649,7 +613,7 @@
                 }
               },
               {
-                "id": "b1wxtyje1k9e",
+                "id": "b13aul64jlf5",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -670,7 +634,7 @@
                 }
               },
               {
-                "id": "b2wd8nxs39d",
+                "id": "b1abivb9g48b",
                 "type": "text",
                 "d": {
                   "x": 18,
@@ -694,14 +658,14 @@
             "name": "Programs"
           },
           {
-            "id": "s1vshf161chq",
+            "id": "s1mgxg7w7ov4",
             "theme": "white",
             "rows": 10,
             "padTop": 88,
             "padBottom": 88,
             "blocks": [
               {
-                "id": "bs8r3qyisnd",
+                "id": "bhy5kpalmhu",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -715,7 +679,7 @@
                 "style": {}
               },
               {
-                "id": "b1rr4fpgxcue",
+                "id": "b14ri6sknd1h",
                 "type": "button",
                 "d": {
                   "x": 0,
@@ -734,7 +698,7 @@
                 "style": {}
               },
               {
-                "id": "b1pbx3ba1njz",
+                "id": "byy70zq4ja8",
                 "type": "button",
                 "d": {
                   "x": 5,
@@ -753,7 +717,7 @@
                 "style": {}
               },
               {
-                "id": "bnz3g9l1ppi",
+                "id": "big20s0ctkz",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -775,14 +739,14 @@
             "name": "Lessons"
           },
           {
-            "id": "s1kzehc012lp",
+            "id": "s17rhpkd4p3x",
             "theme": "primary",
             "rows": 9,
             "padTop": 88,
             "padBottom": 88,
             "blocks": [
               {
-                "id": "b1moimy1w3y",
+                "id": "b1l7xxda1wo5",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -796,7 +760,7 @@
                 "style": {}
               },
               {
-                "id": "bwg45fe1jw2",
+                "id": "b1ibtkgq1ytf",
                 "type": "button",
                 "d": {
                   "x": 6,
@@ -815,7 +779,7 @@
                 "style": {}
               },
               {
-                "id": "b47mqa21n0o",
+                "id": "b15wwsob18ku",
                 "type": "button",
                 "d": {
                   "x": 12,
@@ -842,20 +806,20 @@
         "seoDescription": "Iowa City Mosque (Al-Iman Center of Iowa) — prayer times, lessons, weekend school and community services in Iowa City."
       },
       {
-        "id": "pvac6rehxzx",
+        "id": "ppws7n795ry",
         "title": "Prayer Times",
         "slug": "prayer-times",
         "showInNav": true,
         "sections": [
           {
-            "id": "s72n6hymojn",
+            "id": "sd32q6h1snb",
             "theme": "dark",
             "rows": 27,
             "padTop": 64,
             "padBottom": 72,
             "blocks": [
               {
-                "id": "boaurnz1bdy",
+                "id": "b9g8feogufx",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -869,7 +833,7 @@
                 "style": {}
               },
               {
-                "id": "b155vosza1de",
+                "id": "byhngnhz9t0",
                 "type": "embed",
                 "d": {
                   "x": 5,
@@ -896,14 +860,14 @@
             "patternOpacity": 0.07
           },
           {
-            "id": "sarpsn31mxc",
+            "id": "scvecvy1gqb",
             "theme": "white",
             "rows": 2,
             "padTop": 40,
             "padBottom": 40,
             "blocks": [
               {
-                "id": "brhaykv1oed",
+                "id": "b1f1ymbt120s",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -919,7 +883,7 @@
                 }
               },
               {
-                "id": "bny7evm1d4f",
+                "id": "b1dprff6jtp8",
                 "type": "button",
                 "d": {
                   "x": 14,
@@ -938,7 +902,7 @@
                 "style": {}
               },
               {
-                "id": "b1fmicll17ev",
+                "id": "bwiy4g3dj68",
                 "type": "button",
                 "d": {
                   "x": 19,
@@ -959,14 +923,14 @@
             ]
           },
           {
-            "id": "s1tpgz1zun27",
+            "id": "sl15sl11a2e",
             "theme": "light",
             "rows": 15,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b6l6rjsvs0n",
+                "id": "b4a9m68xide",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -980,7 +944,7 @@
                 "style": {}
               },
               {
-                "id": "buiaqrzq7xv",
+                "id": "brz00srpwdm",
                 "type": "button",
                 "d": {
                   "x": 0,
@@ -999,7 +963,7 @@
                 "style": {}
               },
               {
-                "id": "brr0fwy1vn8",
+                "id": "b74nek211ab",
                 "type": "map",
                 "d": {
                   "x": 9,
@@ -1020,14 +984,14 @@
             ]
           },
           {
-            "id": "s115ytybtnc7",
+            "id": "sa82m2f1wtp",
             "theme": "white",
             "rows": 13,
             "padTop": 40,
             "padBottom": 40,
             "blocks": [
               {
-                "id": "bn99ejq1vh9",
+                "id": "b1idj69o1di9",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1048,7 +1012,7 @@
                 }
               },
               {
-                "id": "btafwaa1tkg",
+                "id": "b1scwy7j1vit",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -1074,20 +1038,20 @@
         "seoDescription": "Daily adhan and iqamah times at Iowa City Mosque, plus directions to the masjid."
       },
       {
-        "id": "p1gsjaz01yjg",
+        "id": "p1p4v7n1f8m",
         "title": "Lessons",
         "slug": "lessons",
         "showInNav": true,
         "sections": [
           {
-            "id": "s14hjbuyavve",
+            "id": "sai4eog9cpx",
             "theme": "dark",
             "rows": 7,
             "padTop": 72,
             "padBottom": 84,
             "blocks": [
               {
-                "id": "b68pihf1c9z",
+                "id": "bu5cidhqbt",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -1105,14 +1069,144 @@
             "patternOpacity": 0.07
           },
           {
-            "id": "sip15dgaawf",
+            "id": "seo6wc517k2",
+            "name": "Recorded series",
+            "theme": "white",
+            "rows": 19,
+            "padTop": 80,
+            "padBottom": 80,
+            "blocks": [
+              {
+                "id": "b129ixnq4gk0",
+                "type": "text",
+                "d": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 16,
+                  "h": 4
+                },
+                "props": {
+                  "html": "<p class=\"sf-label\">Recorded series</p><h2>Listen to past lessons</h2><p>Complete lesson series recorded at the masjid, newest first. Choose a series to listen to every lesson on Mixlr.</p>"
+                },
+                "style": {}
+              },
+              {
+                "id": "b127ve191b3k",
+                "type": "button",
+                "d": {
+                  "x": 18,
+                  "y": 1,
+                  "w": 6,
+                  "h": 2
+                },
+                "props": {
+                  "label": "All series on Mixlr",
+                  "href": "https://iowacitymosque.mixlr.com/collections",
+                  "newTab": true,
+                  "variant": "outline",
+                  "size": "md",
+                  "align": "stretch"
+                },
+                "style": {}
+              },
+              {
+                "id": "b1nx0qyw6x9e",
+                "type": "links",
+                "d": {
+                  "x": 0,
+                  "y": 5,
+                  "w": 24,
+                  "h": 13
+                },
+                "props": {
+                  "layout": "list",
+                  "columns": 2,
+                  "items": [
+                    {
+                      "title": "40 Hadith Imam Nawawi",
+                      "url": "https://iowacitymosque.mixlr.com/collections/3458",
+                      "description": "Ustaadh Hisham Abouzeid · 7 lessons",
+                      "image": "/samples/mixlr/fb1f291b8a5dd69dd6f77e4b27e41a76.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "Tafsir Ibn Abi Zamanin",
+                      "url": "https://iowacitymosque.mixlr.com/collections/3455",
+                      "description": "4 lessons",
+                      "image": "/samples/mixlr/fb1f291b8a5dd69dd6f77e4b27e41a76.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "The obligatory duties that every Muslim and Muslimah must know",
+                      "url": "https://iowacitymosque.mixlr.com/collections/3050",
+                      "description": "Ustaath Abu AbdirRahmaan Samir · 6 lessons",
+                      "image": "/samples/mixlr/839293a6c951f418c07a2440ea6d91d1.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "Explanation of The Four Principles",
+                      "url": "https://iowacitymosque.mixlr.com/collections/2995",
+                      "description": "Ustaath Hisham Abouzeid ⁨حفظه الله⁩ · 3 lessons",
+                      "image": "/samples/mixlr/34bc8fdf2896558cdc11e57874d24938.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "Al-Qasidah Al-Ha’iyyah",
+                      "url": "https://iowacitymosque.mixlr.com/collections/2988",
+                      "description": "Ustaath Hishaam Abouzeid · 6 lessons",
+                      "image": "/samples/mixlr/58535030ce6f0fc004e23b1cc278c89e.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "Explanation of the Six Fundamental Principles",
+                      "url": "https://iowacitymosque.mixlr.com/collections/2980",
+                      "description": "5 lessons",
+                      "image": "/samples/mixlr/071df6c8002dd8b88f52717bf0b3acee.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "Explanation of The Book of Fasting from ʿUmdat al-Aḥkām",
+                      "url": "https://iowacitymosque.mixlr.com/collections/2739",
+                      "description": "⁨شرح كتاب الصيام من عمدة الأحكام⁩ · 1 lesson",
+                      "image": "/samples/mixlr/d560593390a1e1c858bb7a1b57a85efd.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "The Foundations of the Religious Creed",
+                      "url": "https://iowacitymosque.mixlr.com/collections/2526",
+                      "description": "22 lessons",
+                      "image": "/samples/mixlr/8c754a4acac21b81fff193fd26baea50.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "Umdat Al-Ahkam - Short Series",
+                      "url": "https://iowacitymosque.mixlr.com/collections/2257",
+                      "description": "70 lessons",
+                      "image": "/samples/mixlr/fb1f291b8a5dd69dd6f77e4b27e41a76.webp",
+                      "newTab": true
+                    },
+                    {
+                      "title": "Manhaj Al Haqq",
+                      "url": "https://iowacitymosque.mixlr.com/collections/1927",
+                      "description": "Shaykh Dr. AbdurRahman Al-Omaisan · 5 lessons",
+                      "image": "/samples/mixlr/fb1f291b8a5dd69dd6f77e4b27e41a76.webp",
+                      "newTab": true
+                    }
+                  ]
+                },
+                "style": {}
+              }
+            ]
+          },
+          {
+            "id": "s1jckclooi7v",
             "theme": "light",
             "rows": 17,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b75fwnhhc0u",
+                "id": "b97if2w10r8",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -1126,7 +1220,7 @@
                 "style": {}
               },
               {
-                "id": "b1k27z8qlo6h",
+                "id": "bng0am1riwk",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1147,7 +1241,7 @@
                 }
               },
               {
-                "id": "b17oof1u3ixy",
+                "id": "bg03pp31p3d",
                 "type": "text",
                 "d": {
                   "x": 8,
@@ -1168,7 +1262,7 @@
                 }
               },
               {
-                "id": "b17kzd1web3r",
+                "id": "b1h48q052xpy",
                 "type": "text",
                 "d": {
                   "x": 16,
@@ -1189,7 +1283,7 @@
                 }
               },
               {
-                "id": "b1dhkc6s1ekt",
+                "id": "b3bjlp8e8jy",
                 "type": "button",
                 "d": {
                   "x": 9,
@@ -1210,14 +1304,14 @@
             ]
           },
           {
-            "id": "sxhirhv1s0o",
+            "id": "sw1k8m68kf8",
             "theme": "white",
-            "rows": 12,
+            "rows": 13,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "bnc4b3g15is",
+                "id": "b1f031z2xt4n",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1226,12 +1320,12 @@
                   "h": 8
                 },
                 "props": {
-                  "html": "<p class=\"sf-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"></rect><path d=\"M5 11a7 7 0 0 0 14 0M12 18v3\"></path>Lisasdfasdfadf</svg></p><p class=\"sf-label\">Listen live</p><h2>Never miss a lesson</h2><p>Lectures and khutbahs are streamed live from the masjid on Mixlr, and recordings are posted on YouTube.</p>"
+                  "html": "<p class=\"sf-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"11\" rx=\"3\"></rect><path d=\"M5 11a7 7 0 0 0 14 0M12 18v3\"></path>Lisasdfasdfadf</svg></p><p class=\"sf-label\">Listen live</p><h2>Never miss a lesson</h2><p>Lectures and khutbahs are streamed live from the masjid on Mixlr, recordings are posted on YouTube, and announcements are shared on our Telegram channel.</p>"
                 },
                 "style": {}
               },
               {
-                "id": "b1aimwhs1fu0",
+                "id": "b2r13pc1vmp",
                 "type": "button",
                 "d": {
                   "x": 0,
@@ -1250,7 +1344,7 @@
                 "style": {}
               },
               {
-                "id": "b11e06j4frsv",
+                "id": "bbzpwz31q3y",
                 "type": "button",
                 "d": {
                   "x": 5,
@@ -1260,7 +1354,7 @@
                 },
                 "props": {
                   "label": "Mixlr channel",
-                  "href": "http://mixlr.com/iowacitymosque",
+                  "href": "https://iowacitymosque.mixlr.com",
                   "newTab": true,
                   "variant": "outline",
                   "size": "md",
@@ -1269,7 +1363,7 @@
                 "style": {}
               },
               {
-                "id": "b2x18cynwgg",
+                "id": "b1x59xuhfw84",
                 "type": "audio",
                 "d": {
                   "x": 12,
@@ -1287,6 +1381,25 @@
                   "padding": 16,
                   "radius": 20
                 }
+              },
+              {
+                "id": "bfo99e81nya",
+                "type": "button",
+                "d": {
+                  "x": 0,
+                  "y": 11,
+                  "w": 10,
+                  "h": 2
+                },
+                "props": {
+                  "label": "Join our Telegram channel",
+                  "href": "https://t.me/iowacitymosque",
+                  "newTab": true,
+                  "variant": "outline",
+                  "size": "md",
+                  "align": "stretch"
+                },
+                "style": {}
               }
             ]
           }
@@ -1294,20 +1407,20 @@
         "seoDescription": "Weekly Qur’an, tafsir and hadith lessons at Iowa City Mosque, streamed live on Mixlr."
       },
       {
-        "id": "pe3rrztzcad",
+        "id": "ppzoy1l1xtw",
         "title": "Weekend School",
         "slug": "weekend-school",
         "showInNav": true,
         "sections": [
           {
-            "id": "s104x5g8qq22",
+            "id": "s1br7llvcqxk",
             "theme": "dark",
             "rows": 5,
             "padTop": 72,
             "padBottom": 84,
             "blocks": [
               {
-                "id": "bp5i7f118np",
+                "id": "b106gcwz1trh",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -1325,14 +1438,14 @@
             "patternOpacity": 0.07
           },
           {
-            "id": "s1b9izurmjzn",
+            "id": "s1dme0r4bub7",
             "theme": "white",
             "rows": 11,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "butfqf21b4v",
+                "id": "bxtwt9imzwa",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1346,7 +1459,7 @@
                 "style": {}
               },
               {
-                "id": "b1ioprfy1bx9",
+                "id": "bsu7k571yky",
                 "type": "text",
                 "d": {
                   "x": 13,
@@ -1365,7 +1478,7 @@
                 }
               },
               {
-                "id": "b1kzdzha12ha",
+                "id": "b4g1taj1fwn",
                 "type": "button",
                 "d": {
                   "x": 13,
@@ -1384,7 +1497,7 @@
                 "style": {}
               },
               {
-                "id": "b1hheuac1ctp",
+                "id": "b1d9owlioi2s",
                 "type": "button",
                 "d": {
                   "x": 18,
@@ -1405,14 +1518,14 @@
             ]
           },
           {
-            "id": "s1w61eno93vg",
+            "id": "su3a1x01gsx",
             "theme": "light",
             "rows": 12,
             "padTop": 72,
             "padBottom": 72,
             "blocks": [
               {
-                "id": "b1t6w1lbqqfr",
+                "id": "b1f2cdz612md",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1433,7 +1546,7 @@
                 }
               },
               {
-                "id": "bj60m6fngda",
+                "id": "b1ocmrxh1qzi",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -1457,14 +1570,14 @@
             ]
           },
           {
-            "id": "skxalj923ib",
+            "id": "s1a5je4khk2l",
             "theme": "primary",
             "rows": 9,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b1j0z8ip1kfy",
+                "id": "bm7cie5gzgr",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -1478,7 +1591,7 @@
                 "style": {}
               },
               {
-                "id": "buhr8nb11rf",
+                "id": "b1waupnbsopj",
                 "type": "button",
                 "d": {
                   "x": 8,
@@ -1504,20 +1617,20 @@
         "seoDescription": "Weekend School at Iowa City Mosque — enrollment, teacher applications and registration help."
       },
       {
-        "id": "p1akwu619ne",
+        "id": "p1d2hhbv1l2l",
         "title": "Cemetery",
         "slug": "cemetery",
         "showInNav": true,
         "sections": [
           {
-            "id": "s1ffpnt3vlh8",
+            "id": "symc2oz1mgq",
             "theme": "dark",
             "rows": 4,
             "padTop": 72,
             "padBottom": 84,
             "blocks": [
               {
-                "id": "bh424kk1pz0",
+                "id": "b3ukk2iaviv",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -1535,14 +1648,14 @@
             "patternOpacity": 0.07
           },
           {
-            "id": "s1y2h8an1076",
+            "id": "snuecci1dnu",
             "theme": "white",
             "rows": 14,
             "padTop": 72,
             "padBottom": 64,
             "blocks": [
               {
-                "id": "bk96w0d1x88",
+                "id": "b2v0qndlpk",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -1556,7 +1669,7 @@
                 "style": {}
               },
               {
-                "id": "b56a1vmbcp2",
+                "id": "baovqm3jphz",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1574,7 +1687,7 @@
                 }
               },
               {
-                "id": "br708vjocel",
+                "id": "blrryvbf70f",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -1594,14 +1707,14 @@
             ]
           },
           {
-            "id": "slzod7rvzv0",
+            "id": "s91l3zjnjqu",
             "theme": "light",
             "rows": 22,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b1mqqukfk91g",
+                "id": "bmxlt5u1ouh",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -1615,7 +1728,7 @@
                 "style": {}
               },
               {
-                "id": "bw08phn1l3l",
+                "id": "b1pe44ey176q",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1636,7 +1749,7 @@
                 }
               },
               {
-                "id": "b1qfu9rldr0b",
+                "id": "b1xaoo31xcg",
                 "type": "text",
                 "d": {
                   "x": 8,
@@ -1657,7 +1770,7 @@
                 }
               },
               {
-                "id": "bvo02nq1ngt",
+                "id": "bbc1ac41d6q",
                 "type": "text",
                 "d": {
                   "x": 16,
@@ -1678,7 +1791,7 @@
                 }
               },
               {
-                "id": "bkor3lt18t8",
+                "id": "b1pfcejbaxl2",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -1699,7 +1812,7 @@
                 }
               },
               {
-                "id": "b6zzre51o0d",
+                "id": "b130zszgesko",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -1720,7 +1833,7 @@
                 }
               },
               {
-                "id": "b16uo0fdzv4",
+                "id": "bwas4kb1f5b",
                 "type": "text",
                 "d": {
                   "x": 2,
@@ -1734,7 +1847,7 @@
                 "style": {}
               },
               {
-                "id": "b1wrzdw415k4",
+                "id": "b1f7hcwf19ew",
                 "type": "pdf",
                 "d": {
                   "x": 8,
@@ -1753,14 +1866,14 @@
             ]
           },
           {
-            "id": "s1f6s3hiid8s",
+            "id": "s1263hjq1efr",
             "theme": "white",
             "rows": 20,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b1ljwxup1hs2",
+                "id": "b9os3s1ezq",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -1774,7 +1887,7 @@
                 "style": {}
               },
               {
-                "id": "b1vssb9s1mqi",
+                "id": "b16qjslnailk",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1795,7 +1908,7 @@
                 }
               },
               {
-                "id": "b6t9aj11gnq",
+                "id": "bejd4vizaer",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -1816,7 +1929,7 @@
                 }
               },
               {
-                "id": "b14lmzk65txx",
+                "id": "b1j4ssjjuzip",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1837,7 +1950,7 @@
                 }
               },
               {
-                "id": "b1dytutsfjmo",
+                "id": "b1xxqx9hp4d6",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -1858,7 +1971,7 @@
                 }
               },
               {
-                "id": "b1eygyyzf48q",
+                "id": "b4umbxl1fi9",
                 "type": "text",
                 "d": {
                   "x": 2,
@@ -1874,14 +1987,14 @@
             ]
           },
           {
-            "id": "s1to5xb9gh42",
+            "id": "s1telrzrhl7c",
             "theme": "light",
             "rows": 13,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b8uomgm14kv",
+                "id": "b1h6899ah33i",
                 "type": "text",
                 "d": {
                   "x": 2,
@@ -1895,7 +2008,7 @@
                 "style": {}
               },
               {
-                "id": "b17lbtfldok4",
+                "id": "b8t0jaezv1u",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -1916,7 +2029,7 @@
                 }
               },
               {
-                "id": "bw4380cmrps",
+                "id": "b1jorkbe3h43",
                 "type": "text",
                 "d": {
                   "x": 8,
@@ -1937,7 +2050,7 @@
                 }
               },
               {
-                "id": "b11ofw2f1ma7",
+                "id": "b1053r58qx8o",
                 "type": "text",
                 "d": {
                   "x": 16,
@@ -1960,14 +2073,14 @@
             ]
           },
           {
-            "id": "s1k2eawjdnwj",
+            "id": "s1iauri4qehd",
             "theme": "white",
             "rows": 22,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b1wm0t9v1ufa",
+                "id": "bc6wkgo1kqs",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -1987,14 +2100,14 @@
             ]
           },
           {
-            "id": "s16g89l61qiy",
+            "id": "sf6x7ulhep5",
             "theme": "light",
             "rows": 13,
             "padTop": 40,
             "padBottom": 40,
             "blocks": [
               {
-                "id": "bjohvb014uj",
+                "id": "b6id7fko2i8",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -2015,7 +2128,7 @@
                 }
               },
               {
-                "id": "bl2ljx1bbp",
+                "id": "b1s3561drc8g",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -2041,20 +2154,20 @@
         "seoDescription": "Al-Iman Cemetery policies, burial procedures and compliance information."
       },
       {
-        "id": "p15jli4x1chr",
+        "id": "pxfapsy1kpg",
         "title": "About",
         "slug": "about",
         "showInNav": true,
         "sections": [
           {
-            "id": "s164wsri1z06",
+            "id": "s1dexd8p1fez",
             "theme": "dark",
             "rows": 7,
             "padTop": 72,
             "padBottom": 84,
             "blocks": [
               {
-                "id": "b1gfyby87py4",
+                "id": "bau1jl7inzy",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -2072,14 +2185,14 @@
             "patternOpacity": 0.07
           },
           {
-            "id": "sszsrk16k93",
+            "id": "s17rmrxt1bnb",
             "theme": "white",
             "rows": 10,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b1mt7uo214kq",
+                "id": "b16lxc901krn",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -2093,7 +2206,7 @@
                 "style": {}
               },
               {
-                "id": "b1cg0aoz1l42",
+                "id": "b7tysjx1ld1",
                 "type": "text",
                 "d": {
                   "x": 13,
@@ -2116,14 +2229,14 @@
             ]
           },
           {
-            "id": "sn15cu6n319",
+            "id": "s15g3e3j1lov",
             "theme": "primary",
             "rows": 7,
             "padTop": 88,
             "padBottom": 88,
             "blocks": [
               {
-                "id": "bnvorwugntk",
+                "id": "byeyt7x1cbd",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -2141,14 +2254,14 @@
             "patternOpacity": 0.1
           },
           {
-            "id": "su4h2grqy1y",
+            "id": "s1rxjvxa6sgn",
             "theme": "light",
             "rows": 10,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b1fnf1gk1w6s",
+                "id": "boiqt9fd86o",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -2162,7 +2275,7 @@
                 "style": {}
               },
               {
-                "id": "bqq1kk3cuhv",
+                "id": "b1emtzer1bk7",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -2183,7 +2296,7 @@
                 }
               },
               {
-                "id": "brki5in1ba5",
+                "id": "bu8227e9r5n",
                 "type": "text",
                 "d": {
                   "x": 8,
@@ -2204,7 +2317,7 @@
                 }
               },
               {
-                "id": "b1hr64sl5d5g",
+                "id": "b1huuimjrl9s",
                 "type": "text",
                 "d": {
                   "x": 16,
@@ -2227,14 +2340,14 @@
             ]
           },
           {
-            "id": "s10qxlmc9fdx",
+            "id": "szw976w10tg",
             "theme": "white",
             "rows": 9,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "bv4ii6x1685",
+                "id": "b1kwn0d3e9ai",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -2248,7 +2361,7 @@
                 "style": {}
               },
               {
-                "id": "beybj1ldzc4",
+                "id": "b1pj4qiw1j8d",
                 "type": "button",
                 "d": {
                   "x": 7,
@@ -2267,7 +2380,7 @@
                 "style": {}
               },
               {
-                "id": "b660rc5rudm",
+                "id": "bqzgvka1w9j",
                 "type": "button",
                 "d": {
                   "x": 12,
@@ -2291,20 +2404,20 @@
         "seoDescription": "About Al-Iman Center of Iowa (Masjid Al-Iman) — mission, activities, history and leadership."
       },
       {
-        "id": "pjxyglp1bk7",
+        "id": "p1n4gley3iba",
         "title": "Contact",
         "slug": "contact",
         "showInNav": true,
         "sections": [
           {
-            "id": "s1byajni1vro",
+            "id": "shtmqndrka8",
             "theme": "dark",
             "rows": 7,
             "padTop": 72,
             "padBottom": 84,
             "blocks": [
               {
-                "id": "b10bo8oxfpy",
+                "id": "b88pkin1mh8",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -2322,14 +2435,14 @@
             "patternOpacity": 0.07
           },
           {
-            "id": "s1jd0wh218uv",
+            "id": "slacsywjz21",
             "theme": "white",
             "rows": 13,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b30mhku4cjf",
+                "id": "b11zuty31052",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -2338,7 +2451,7 @@
                   "h": 13
                 },
                 "props": {
-                  "html": "<p class=\"sf-label\">Visit us</p><h3>Iowa City Mosque</h3><p class=\"sf-facts\" style=\"flex-direction:column;gap:.9em\"><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg><a href=\"https://maps.google.com/?q=Iowa+City+Mosque+1812+W+Benton+St+Iowa+City+IA+52246\" target=\"_blank\" rel=\"noopener\">1812 W Benton St, Iowa City, IA 52246</a></span><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z\"/></svg><a href=\"tel:+13193546167\">(319) 354-6167</a></span><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/></svg><a href=\"mailto:info@iowacitymosque.org\">info@iowacitymosque.org</a></span></p><p>For questions, to schedule a visit to the mosque, or to request a guest speaker, please complete the form.</p><p><a class=\"sf-more\" href=\"https://maps.google.com/?q=Iowa+City+Mosque+1812+W+Benton+St+Iowa+City+IA+52246\">Get directions <span aria-hidden=\"true\">→</span></a></p>"
+                  "html": "<p class=\"sf-label\">Visit us</p><h3>Iowa City Mosque</h3><p class=\"sf-facts\" style=\"flex-direction:column;gap:.9em\"><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg><a href=\"https://maps.google.com/?q=Iowa+City+Mosque+1812+W+Benton+St+Iowa+City+IA+52246\" target=\"_blank\" rel=\"noopener\">1812 W Benton St, Iowa City, IA 52246</a></span><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z\"/></svg><a href=\"tel:+13193546167\">(319) 354-6167</a></span><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/></svg><a href=\"mailto:info@iowacitymosque.org\">info@iowacitymosque.org</a></span></p><p>For questions, to schedule a visit to the mosque, or to request a guest speaker, please complete the form.</p><p><a class=\"sf-more\" href=\"https://maps.google.com/?q=Iowa+City+Mosque+1812+W+Benton+St+Iowa+City+IA+52246\">Get directions <span aria-hidden=\"true\">→</span></a></p><p class=\"sf-label\" style=\"margin-top:1.6em\">Follow us</p><p class=\"sf-social\"><a href=\"https://www.youtube.com/@iowacitymosque384/\" target=\"_blank\" rel=\"noopener\" aria-label=\"YouTube\" title=\"YouTube\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2 15.2 12 10 8.8z\"/></svg></a><a href=\"https://t.me/iowacitymosque\" target=\"_blank\" rel=\"noopener\" aria-label=\"Telegram\" title=\"Telegram\"><svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M21.4 3.6 2.9 10.8c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.5c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.5-1.7zM8.4 13.5l9.7-6.1c.5-.3.9-.1.5.2l-8 7.3-.3 3.3z\"/></svg></a><a href=\"https://iowacitymosque.mixlr.com\" target=\"_blank\" rel=\"noopener\" aria-label=\"Mixlr — listen live\" title=\"Mixlr — listen live\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M8.5 15.5a5 5 0 0 1 0-7M15.5 8.5a5 5 0 0 1 0 7M5.6 18.4a9 9 0 0 1 0-12.8M18.4 5.6a9 9 0 0 1 0 12.8\"/></svg></a></p>"
                 },
                 "style": {
                   "theme": "dark",
@@ -2348,7 +2461,7 @@
                 }
               },
               {
-                "id": "b1kgby1a1utv",
+                "id": "b10jzx2qwr0g",
                 "type": "form",
                 "d": {
                   "x": 11,
@@ -2412,14 +2525,14 @@
             ]
           },
           {
-            "id": "s11r9znyuvih",
+            "id": "sw4ifhs1a9o",
             "theme": "light",
             "rows": 14,
             "padTop": 0,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b1gc1wbi1lzx",
+                "id": "b32i5h91b4v",
                 "type": "map",
                 "d": {
                   "x": 0,
@@ -2442,20 +2555,20 @@
         "seoDescription": "Contact Iowa City Mosque — address, phone, email and contact form."
       },
       {
-        "id": "p1w8kosrgdfr",
+        "id": "pp9v1j486lc",
         "title": "Donate",
         "slug": "donate",
         "showInNav": false,
         "sections": [
           {
-            "id": "s16uefzof3di",
+            "id": "sedxqc3taa7",
             "theme": "dark",
             "rows": 10,
             "padTop": 72,
             "padBottom": 84,
             "blocks": [
               {
-                "id": "b20mwd21wlf",
+                "id": "bs4pexsry32",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -2469,7 +2582,7 @@
                 "style": {}
               },
               {
-                "id": "bupfiwx172p",
+                "id": "b1ehu67910eq",
                 "type": "button",
                 "d": {
                   "x": 6,
@@ -2488,7 +2601,7 @@
                 "style": {}
               },
               {
-                "id": "b1wqaop81fc5",
+                "id": "bt39vy91jnw",
                 "type": "button",
                 "d": {
                   "x": 12,
@@ -2511,14 +2624,14 @@
             "patternOpacity": 0.07
           },
           {
-            "id": "sw1c9ha17vh",
+            "id": "s135tm3c1pu9",
             "theme": "light",
             "rows": 14,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b134oyhj1f95",
+                "id": "b1igr2vvhk0t",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -2532,7 +2645,7 @@
                 "style": {}
               },
               {
-                "id": "b10dvknc1f8l",
+                "id": "b1nsabjtrza5",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -2553,7 +2666,7 @@
                 }
               },
               {
-                "id": "bfupo8k17dx",
+                "id": "b1voadol1t01",
                 "type": "text",
                 "d": {
                   "x": 8,
@@ -2574,7 +2687,7 @@
                 }
               },
               {
-                "id": "b1y5n4pl1kxa",
+                "id": "b3j4mjgqlmo",
                 "type": "text",
                 "d": {
                   "x": 16,
@@ -2597,14 +2710,14 @@
             ]
           },
           {
-            "id": "s19i15su543v",
+            "id": "synxxf51mjx",
             "theme": "white",
             "rows": 10,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b4w6o3k1553",
+                "id": "bq4qwwfxz9q",
                 "type": "text",
                 "d": {
                   "x": 0,
@@ -2618,7 +2731,7 @@
                 "style": {}
               },
               {
-                "id": "bqczsgq1jzq",
+                "id": "b1kor6ejqao6",
                 "type": "text",
                 "d": {
                   "x": 12,
@@ -2639,7 +2752,7 @@
                 }
               },
               {
-                "id": "bdj9lgz13x7",
+                "id": "b1s0s2nd93fi",
                 "type": "pdf",
                 "d": {
                   "x": 0,
@@ -2658,14 +2771,14 @@
             ]
           },
           {
-            "id": "s9nq4p11rpw",
+            "id": "sd8wfmp1myt",
             "theme": "primary",
             "rows": 9,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b3rus2wyj1d",
+                "id": "b7rqh5fha2l",
                 "type": "text",
                 "d": {
                   "x": 3,
@@ -2679,7 +2792,7 @@
                 "style": {}
               },
               {
-                "id": "b160bnds1lym",
+                "id": "b1mq49251txi",
                 "type": "button",
                 "d": {
                   "x": 9,
@@ -2705,20 +2818,20 @@
         "seoDescription": "Donate to Iowa City Mosque via PayPal, Zelle, bank deposit or monthly auto withdrawal."
       },
       {
-        "id": "paey39o12p8",
+        "id": "p10b3on6kta8",
         "title": "Islamic Resources",
         "slug": "resources",
         "showInNav": false,
         "sections": [
           {
-            "id": "s1qlu6ai12l9",
+            "id": "s3mydz01bsb",
             "theme": "dark",
             "rows": 2,
             "padTop": 72,
             "padBottom": 84,
             "blocks": [
               {
-                "id": "b1cuqtu5oddk",
+                "id": "b1hrvz0d19t0",
                 "type": "text",
                 "d": {
                   "x": 4,
@@ -2736,14 +2849,14 @@
             "patternOpacity": 0.07
           },
           {
-            "id": "s4x0526qhao",
+            "id": "ss2uqk41345",
             "theme": "light",
-            "rows": 9,
+            "rows": 18,
             "padTop": 80,
             "padBottom": 80,
             "blocks": [
               {
-                "id": "b15pksw1rkmn",
+                "id": "b1bkuf7ne3pr",
                 "type": "links",
                 "d": {
                   "x": 0,
@@ -2794,6 +2907,43 @@
                   ]
                 },
                 "style": {}
+              },
+              {
+                "id": "b1suk5ds1low",
+                "type": "text",
+                "d": {
+                  "x": 0,
+                  "y": 10,
+                  "w": 24,
+                  "h": 2
+                },
+                "props": {
+                  "html": "<h3>For Arabic speakers · <span lang=\"ar\" dir=\"rtl\">للناطقين بالعربية</span></h3>"
+                },
+                "style": {}
+              },
+              {
+                "id": "bgfp8zuto11",
+                "type": "links",
+                "d": {
+                  "x": 0,
+                  "y": 12,
+                  "w": 8,
+                  "h": 6
+                },
+                "props": {
+                  "layout": "cards",
+                  "columns": 1,
+                  "items": [
+                    {
+                      "title": "Shaykh ʿAbd al-Razzāq al-Badr",
+                      "url": "https://al-badr.net/",
+                      "description": "⁨الموقع الرسمي لفضيلة الشيخ عبد الرزاق بن عبد المحسن البدر⁩ — the Shaykh’s official website, in Arabic.",
+                      "newTab": true
+                    }
+                  ]
+                },
+                "style": {}
               }
             ]
           }
@@ -2804,12 +2954,5 @@
     "favicon": "/samples/iowa-city-mosque-logo.png",
     "lang": "en"
   },
-  "assets": [
-    {
-      "id": "afsn1ecfo5e",
-      "name": "Screenshot 2026-11-24 at 22-15-48 Fall Break Knowledge Seminar — Detailed Class Schedule - Fall-Break-Schedule-FINAL-18x12-print.pdf.png",
-      "type": "image/png",
-      "path": "assets/afsn1ecfo5e.png"
-    }
-  ]
+  "assets": []
 }
